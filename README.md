@@ -61,7 +61,7 @@ Datasets/Blood_sucking_insect
 Each line in label files: `image_path species_id genus_id family_id gender_id`
 
 ## Weights
-Placeholder
+Trained weight can be downloaded here: [model_best_Insect_300_448_p1.0_bz32_shufflenet_v2_with_gender.pth](https://github.com/Assu4E/AIMS/releases/download/v1.0/model_best_Insect_300_448_p1.0_bz32_shufflenet_v2_with_gender.pth)
 
 ## Credits
 
